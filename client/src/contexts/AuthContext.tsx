@@ -1,8 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import axios from 'axios';
 
-// ✅ Define your backend URL here
-const BASE_URL = 'https://bookmyevent-7j5w.onrender.com'; // or your deployed backend URL
+
 
 interface User {
   id: number;
